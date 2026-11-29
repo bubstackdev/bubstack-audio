@@ -24,3 +24,7 @@ The MIDI output test creates a virtual CoreMIDI destination; it needs a session 
 
 - No app-specific UI copy or app names in here: callers pass CoreMIDI client/port names.
 - Changes must keep MIDI Me's checks passing (`sh Scripts/check.sh` and its UI tests in midi-me).
+
+## License
+
+MIT, see `LICENSE`. The FluidR3 GM soundbank has its own MIT license in `Soundbanks/FluidR3/`.
