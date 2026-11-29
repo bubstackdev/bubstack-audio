@@ -1,0 +1,5 @@
+.worktrees/
+.build/
+.swiftpm/
+.DS_Store
+*.sf2

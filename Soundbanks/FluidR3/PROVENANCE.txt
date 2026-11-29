@@ -1,0 +1,40 @@
+FluidR3 General MIDI SoundFont — release 3.1
+
+Retrieved 2026-09-29 from PianoBooster's maintained fluid-soundfont release.
+The repository documents this as the original Ubuntu fluid-soundfont package.
+Publisher: https://github.com/pianobooster/fluid-soundfont
+Release: https://github.com/pianobooster/fluid-soundfont/releases/tag/v3.1
+Asset: https://github.com/pianobooster/fluid-soundfont/releases/download/v3.1/FluidR3_GM.sf2
+License: https://github.com/pianobooster/fluid-soundfont/blob/main/COPYING
+Original README: https://github.com/pianobooster/fluid-soundfont/blob/main/README
+Package provenance: https://launchpad.net/ubuntu/+source/fluid-soundfont
+
+Bundled filename: FluidR3_GM.sf2
+File bytes: 148398306
+SHA256: 74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0
+
+Reproduce: run `sh Scripts/fetch-fluidr3.sh <app resource dir>` (bubstack-audio)
+before generating or building an app. The SF2 exceeds GitHub's 100 MB file
+limit and is deliberately ignored by Git. The script downloads this fixed
+release, requires the SHA256 above, and atomically installs the verified file.
+Runtime playback never fetches a soundbank or uses the network. Apps that ship
+the bank must also ship LICENSE.txt, README.txt and this file.
+
+The SF2 is unmodified. Its embedded ICMT explicitly states
+"Licensed under the MIT License." Its ICOP states
+"Frank Wen 2000-2002, 2008; Toby Smithe 2008".
+
+Copyright (c) 2000-2002, 2008 Frank Wen
+Copyright (c) 2008 Toby Smithe
+Retain this notice and the complete included LICENSE.txt, which
+reproduces the publisher's COPYING file verbatim. README.txt
+preserves original author acknowledgements and declaration of MIT licensing.
+
+Apple AUMIDISynth offline rendering was validated by MIDI Me's AudioSmoke test
+(midi-me App/Audio/Tests/AudioSmoke.swift). This is standard SF2 with
+PCM samples; no SF3 data or Apple system soundbank samples are bundled.
+
+Selection note: FluidR3Mono 2.315 was evaluated but not bundled because its
+embedded redistribution comment conflicts with its accompanying MIT license.
+This original stereo bank has consistent MIT licensing in its embedded
+metadata and distribution files, at the cost of approximately 23 MB more.
